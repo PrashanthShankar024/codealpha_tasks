@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    
+    <script src="https://kit.fontawesome.com/1483aaaad5.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="" alt="">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#Cerification">Cerifications</a></li>
+                    <li><a href="#Projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>B E Student</p>
+                <h1>Hi,Iam <span>Prashanth S</span> <br>From Bengaluru</h1>
+            </div>
+        </div>
+    </div>
+
+<!-- -----------about------------ -->
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="./images/111.jpg" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p> As a passionate Information Science Engineering student, I strive to combine creativity and
+                        technology to develop smart, efficient, and user-friendly solutions. I am eager to gain
+                        practical industry experience, expand my technical expertise, and contribute to innovative
+                        software and research projects</p>
+                        <div class="tab-titles">
+                            <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                            <p class="tab-links" onclick="opentab('experience')">Projects</p>
+                            <p class="tab-links" onclick="opentab('education')">Education</p>
+                        </div>
+                        <div class="tab-contents active-tab" id="skills">
+                            <ul>
+                                <li><span>HTML||CSS||JS</span><br>creating and maintaining websites</li>
+                                <li><span>SQL</span><br>used to store, manage, and retrieve data from relational databases.</li>
+                                <li><span>Tabuleau and Power BI</span><br>To analyze, visualize, and share insights from data</li>
+                                <li><span>Python Basics</span><br>Built a strong foundation in Python programming through hands-on practice and mini-projects.</li>
+                            </ul>
+                        </div>
+                        <div class="tab-contents" id="experience">
+                            <ul>
+                                <li><span>📊 Predicting Risk-Adjusted Returns & Ranking Mutual Funds</span><br><p>Developed a financial analytics project focused on evaluating mutual fund performance using risk-adjusted metrics,This project blends finance theory with machine learning, offering insights into smarter investment decisions and portfolio optimization.</p></li>
+                                <li><span>Portfolio Website</span><br><p>Developed a fully responsive personal portfolio website using HTML, CSS, and JavaScript to showcase my skills, projects, and contact information.
+Features include smooth navigation, an about section, services overview, project gallery, and a contact form integrated with Google Sheets for data collection.
+</p></li>
+                                <li><span>🛍️ Amazon Clone – Frontend E-Commerce Interface</span><br><p>Designed and developed a responsive e-commerce web interface inspired by Amazon.This project highlights my ability to recreate real-world web layouts and interactions using core frontend technologies. </p></li>
+                            </ul>
+                        </div>
+                        <div class="tab-contents" id="education">
+                            <ul>
+                                <li><span>2022-2026</span><br>BE(Information Science in AMC Engineering College) <br>CGPA=7.6</li>
+                                <li><span>2021</span><br>XII(Sri Adhichunchanagiri Independent PU College) <br>Percentage=91%</li>
+                                <li><span>2019</span><br>x(General Cariyappa Memorial High School) <br>Percentage=88%</li>
+                            </ul>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- ---------------Services----------- -->
+<div id="Cerification">
+     <div class="container">
+        <h1 class="sub-title">My Cerifications and achivements</h1>
+        <div class="Certification-list">
+            <div>
+                <h2>Data Analytics Job Simulation on @Forage</h2>
+                <p>Completed a hands-on virtual experience with Deloitte,
+This simulation strengthened my practical skills in data-driven problem solving and introduced me to real-world scenarios in forensic analytics.
+</p>
+                <a href="./images/certificate.pdf">view certificate</a>
+            </div>
+            <div>
+                <h2>Frontend Development at Code Alpha </h2>
+                <p>Completed a practical internship focused on modern frontend development.
+- Built responsive and interactive web interfaces using HTML, CSS and JavaScript,This internship strengthened my ability to create user-centric web applications and deepened my understanding of scalable frontend architecture.</p>
+                <a href="#">vew cerificate</a>
+            </div>
+            <div>
+                <h2>Python Developer at Codec Technologies </h2>
+                <p>Worked on real-world software development projects involving Python programming, backend development, and data handling. Gained practical experience in writing efficient code, debugging, and collaborating with a development team.</p>
+                <a href="#">view certificate</a>
+            </div>
+            <div>
+                <h2>Basti ki Foundation </h2>
+                <p>Completed a one-month internship focused on fundraising and community engagement.This experience deepened my understanding of grassroots fundraising and the power of education-driven change.- Contributed to initiatives supporting education for underprivileged children.
+- Collaborated with the foundation to enhance outreach and donor participation.
+</p>
+                <a href="./images/Internship Certificate-Basti Ki Pathshala  Foundation (2).pdf">view certificate</a>
+            </div>
+        </div>
+     </div>
+</div>
+
+<!-- ------------Projects-------------- -->
+ <div id="Projects">
+    <div class="container">
+        <h1 class="sub-title">My Projects</h1>
+        <div class="projects-list">
+            <div class="work">
+                <img src="./images/amz.jpg" >
+                <div class="layer">
+                    <h3>🛍️ Amazon Clone – Frontend E-Commerce Interface</h3>
+                    <p> Designed and developed a responsive e-commerce web interface inspired by Amazon.This project highlights my ability to recreate real-world web layouts and interactions using core frontend technologies.   </p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="./images/rrr.avif" >
+                <div class="layer">
+                    <h3>📊 Predicting Risk-Adjusted Returns & Ranking Mutual Funds</h3>
+                    <p>Developed a financial analytics project focused on evaluating mutual fund performance using risk-adjusted metrics,This project blends finance theory with machine learning, offering insights into smarter investment decisions and portfolio optimization.</p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="./images/portfolio.jpg" >
+                <div class="layer">
+                    <h3>💼 Portfolio Website</h3>
+                    <p>Developed a fully responsive personal portfolio website using HTML, CSS, and JavaScript to showcase my skills, projects, and contact information.
+Features include smooth navigation, an about section, services overview, project gallery, and a contact form integrated with Google Sheets for data collection.</p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See more</a>
+    </div>
+ </div>
+
+ <!-- ---------------Contact---------- -->
+
+ <div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left"> 
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i>prashanthprashi024@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i>9591862188</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/prashanth.kohli.3726"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.linkedin.com/in/prashanth-s-825757363/"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/PrashanthShankar024"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=3xhr3rn"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <a href="./images/PrashanthS_Resume.pdf" download class="btn btn2">My Resume</a>
+            </div>
+            <div class="contact-right"> 
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="text" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message" id=""></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+    <!-- <div class="copy-right">
+        <p>Copyright Prashanth,</p>
+    </div> -->
+ </div>
+
+    <script src="./script.js"></script>
+    <script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbzZODFb3MDDm3Olis3T0KhtwGDecdB5A_-cBD1orZFAGYxuLRyjdnYA2A9DDFFkZYN8/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = "Message Sent succesfully"
+        setTimeout(function(){
+            msg.innerHTML = ""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+</body>
+</html>
